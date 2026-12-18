@@ -20,5 +20,4 @@ Confira meu portfólio e meus projetos:
 
 ## 📫 Contato
 
-- [GitHub](https://github.com/Alan-mondego)
-- [LinkedIn](www.linkedin.com/in/alan-mondego)
+- [LinkedIn](https://www.linkedin.com/in/alan-mondego/)
