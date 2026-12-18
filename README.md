@@ -4,25 +4,21 @@
 
 🎓 Bacharelado em Sistemas de Informação - IFMA.
 
+
 ## 🛠️ Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
-- React
-- TypeScript
-- Java
-- Spring
-- Git e GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,java,spring,git,github" />
+</p>
 
 ## 🚀 Projetos
 
 Confira meu portfólio e meus projetos:
 
-- [Portfólio](COLOQUE_O_LINK_DO_PORTFÓLIO)
+- [Portfólio](https://myportifolio-two-ruddy.vercel.app/)
 - [Repositórios GitHub](https://github.com/Alan-mondego?tab=repositories)
 
 ## 📫 Contato
 
 - [GitHub](https://github.com/Alan-mondego)
-- [LinkedIn](COLOQUE_SEU_LINK_DO_LINKEDIN)
+- [LinkedIn](www.linkedin.com/in/alan-mondego)
